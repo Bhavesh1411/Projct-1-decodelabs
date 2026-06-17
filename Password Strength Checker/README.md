@@ -10,7 +10,7 @@ A simple and interactive Python console application that evaluates the strength 
 
 ## Screenshot
 
-![Password Strength Checker Screenshot](screenshot.png)
+![Password Strength Checker Screenshot](Screenshot%202026-06-17%20162859.png)
 
 ## Requirements
 - Python 3.x
